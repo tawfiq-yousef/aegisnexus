@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexusAuth | Secure Login</title>
+    <link rel="stylesheet" href="/css/auth.css">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-header">
+            <div class="logo">
+              <img src="/logowithtext.png" alt="AegisNexus Logo" class="logo-icon-img" />
+            </div>
+            <p class="subtitle">Secure Authentication Portal</p>
+        </div>
+
+        <form id="login-form" class="auth-form">
+            <div class="input-group">
+                <input type="email" id="login-email" required>
+                <label for="login-email">Email</label>
+            </div>
+
+            <div class="input-group">
+                <input type="password" id="login-password" required>
+                <label for="login-password">Password</label>
+            </div>
+
+            <button type="submit" class="auth-btn">
+                <span>Login</span>
+                <div class="btn-glow"></div>
+            </button>
+
+            <div class="auth-footer">
+                <p>New to Nexus? <a href="register.html">Create account</a></p>
+                <p class="security-status">
+                    <span class="connection-dot"></span>
+                    Secure Connection Established
+                </p>
+            </div>
+        </form>
+
+        <div class="particles"></div>
+    </div>
+
+    <script src="/js/auth.js"></script>
+</body>
+</html>
